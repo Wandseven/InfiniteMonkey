@@ -23,4 +23,4 @@ The **Infinite Monkey Theorem** states that a monkey hitting keys at random on a
 ## ⚙️ Installation
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/infinite-monkey-sim.git](https://github.com/yourusername/infinite-monkey-sim.git)
+   git clone https://github.com/Wandseven/InfiniteMonkey.git
